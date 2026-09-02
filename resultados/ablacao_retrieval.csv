@@ -1,0 +1,4 @@
+variante,R@1,R@5,R@10,mAP,n_queries
+"ResNet50 ImageNet puro (2048-d, sem treino)",0.2918,0.4697,0.5495,0.1599,6096
+Modelo final (embedding 256-d float32),0.7931,0.9457,0.9672,0.5148,6096
+Modelo final binarizado (256 bits),0.6911,0.8901,0.9323,0.4326,6096

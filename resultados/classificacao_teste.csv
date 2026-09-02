@@ -1,0 +1,6 @@
+atributo,n,accuracy,f1_macro
+sleeve,6340,0.9177,0.8352
+neckline,4045,0.6944,0.5289
+lower_length,3812,0.9462,0.8113
+upper_pattern,6195,0.774,0.6725
+upper_fabric,6195,0.7801,0.4232

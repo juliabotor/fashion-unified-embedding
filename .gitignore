@@ -1,0 +1,31 @@
+CLAUDE.md
+
+# --- Artefatos pesados: nao versionar ---
+# Pesos do Keras (~383 MB cada: o estado do otimizador Adam vai junto).
+# Guarde o best.weights.h5 em um Release do GitHub ou no Drive.
+*.h5
+*.keras
+*.ckpt
+checkpoint
+
+# Cache de imagens e downloads do dataset (img256.tar ~ 0,61 GB).
+*.tar
+*.tar.gz
+*.zip
+img256/
+data/
+dl/
+
+# --- Saidas de execucao ---
+runs/
+backup/
+.ipynb_checkpoints/
+gradio_cached_examples/
+flagged/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env

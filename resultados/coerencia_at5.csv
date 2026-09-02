@@ -1,0 +1,6 @@
+atributo,modelo_final,resnet50_puro
+sleeve,0.7743,0.6734
+neckline,0.5712,0.5063
+lower_length,0.8694,0.8756
+upper_pattern,0.6385,0.5565
+upper_fabric,0.7687,0.76
