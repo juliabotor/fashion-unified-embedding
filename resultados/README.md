@@ -1,6 +1,6 @@
 # Resultados — run `2026-08-04_v1` (execução 2)
 
-Artefatos leves da execução registrada em [busca_visual_roupas_v2_2.ipynb](../busca_visual_roupas_v2_2.ipynb).
+Artefatos leves da execução registrada em [busca_visual_roupas_v2_exec2.ipynb](../notebooks/historico/busca_visual_roupas_v2_exec2.ipynb).
 Os números de execuções anteriores ficam em [Histórico de execuções](#histórico-de-execuções);
 este arquivo é cumulativo — acrescente, não substitua.
 Os pesos (383 MB) e o cache de imagens (611 MB) **não** estão versionados — veja
@@ -96,7 +96,7 @@ registrados aqui para não se perderem.
 
 | | Execução 1 | Execução 2 |
 |---|---|---|
-| Notebook | `busca_visual_roupas_v2_.ipynb` (commit `cc3505f`) | `busca_visual_roupas_v2_2.ipynb` |
+| Notebook | `busca_visual_roupas_v2_exec1.ipynb` (commit `cc3505f`) | `busca_visual_roupas_v2_exec2.ipynb` |
 | Melhor época (fase B) | 17 | 19 (a última) |
 | R@1 | 0,7823 | **0,7931** |
 | R@5 | 0,9411 | **0,9457** |

@@ -1,5 +1,8 @@
 CLAUDE.md
 
+# --- Config local do Claude Code ---
+.claude/
+
 # --- Artefatos pesados: nao versionar ---
 # Pesos do Keras (~383 MB cada: o estado do otimizador Adam vai junto).
 # Guarde o best.weights.h5 em um Release do GitHub ou no Drive.
@@ -7,12 +10,22 @@ CLAUDE.md
 *.keras
 *.ckpt
 checkpoint
+*.weights.h5
+*.npz
+*.pt
+*.pth
+*.onnx
+*.faiss
 
 # Cache de imagens e downloads do dataset (img256.tar ~ 0,61 GB).
 *.tar
 *.tar.gz
 *.zip
+*.7z
+*.rar
 img256/
+images/
+labels/
 data/
 dl/
 
@@ -29,3 +42,11 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# --- SO / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.tmp
+~$*
