@@ -1,6 +1,6 @@
 # Resultados — run `2026-08-04_v1` (execução 2)
 
-Artefatos leves da execução registrada em [busca_visual_roupas_v2_2.ipynb](../busca_visual_roupas_v2_2.ipynb).
+Artefatos leves da execução registrada em [modelo_final_v2_exec2.ipynb](../notebooks/final/modelo_final_v2_exec2.ipynb).
 Os números de execuções anteriores ficam em [Histórico de execuções](#histórico-de-execuções);
 este arquivo é cumulativo — acrescente, não substitua.
 Os pesos (383 MB) e o cache de imagens (611 MB) **não** estão versionados — veja
